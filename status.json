@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-11-28T16:51:07+00:00",
+  "as_of": "2026-11-28T20:51:11+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -28,17 +28,17 @@
     "tickers": 31
    },
    {
-    "forecasts": 189766,
+    "forecasts": 189808,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1795881026,
+    "newest": 1795899047,
     "tickers": 42020
    },
    {
-    "forecasts": 189766,
+    "forecasts": 189808,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1795881026,
+    "newest": 1795899047,
     "tickers": 42020
    }
   ],
@@ -97,7 +97,7 @@
   "web_questions_this_month": 29
  },
  "bookie": {
-  "as_of": "2026-11-28T17:05:48+00:00",
+  "as_of": "2026-11-28T21:06:09+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -391,7 +391,7 @@
    }
   ],
   "live_fills": 0,
-  "live_orders": 60,
+  "live_orders": 65,
   "nearest": {
    "alpha": 0.00833333,
    "dataset": "crypto-daily",
@@ -403,7 +403,7 @@
   "survivors": 1
  },
  "pit": {
-  "as_of": "2026-11-28T12:19:22+00:00",
+  "as_of": "2026-11-28T20:18:31+00:00",
   "funding_capture_edge": -0.00296,
   "held_out": [
    {
@@ -1197,7 +1197,7 @@
   "windows": 533
  },
  "problems": [],
- "published_at": "2026-11-28T17:12:35+00:00",
+ "published_at": "2026-11-28T21:12:11+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-11-26T14:30:30+00:00",
