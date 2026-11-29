@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-11-29T14:50:41+00:00",
+  "as_of": "2026-11-29T15:51:11+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 422
    },
    {
-    "forecasts": 759,
+    "forecasts": 770,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1795879851,
+    "newest": 1795966431,
     "tickers": 22
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 31
    },
    {
-    "forecasts": 189892,
+    "forecasts": 189934,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1795942226,
-    "tickers": 42020
+    "newest": 1795967447,
+    "tickers": 42062
    },
    {
-    "forecasts": 189892,
+    "forecasts": 189934,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1795942226,
-    "tickers": 42020
+    "newest": 1795967447,
+    "tickers": 42062
    }
   ],
   "scores": [
@@ -74,30 +74,30 @@
     "quoted": 29
    },
    {
-    "brier": 0.11903,
-    "brier_market": 0.11504,
-    "brier_quoted": 0.15674,
-    "contracts": 41934,
-    "events": 7020,
+    "brier": 0.11901,
+    "brier_market": 0.11485,
+    "brier_quoted": 0.15676,
+    "contracts": 41976,
+    "events": 7027,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2174
+    "quoted": 2199
    },
    {
-    "brier": 0.11682,
-    "brier_market": 0.11504,
-    "brier_quoted": 0.153,
-    "contracts": 41934,
-    "events": 7020,
+    "brier": 0.11679,
+    "brier_market": 0.11485,
+    "brier_quoted": 0.15295,
+    "contracts": 41976,
+    "events": 7027,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2174
+    "quoted": 2199
    }
   ],
   "web_questions_this_month": 29
  },
  "bookie": {
-  "as_of": "2026-11-29T15:05:27+00:00",
+  "as_of": "2026-11-29T16:05:48+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1197,7 +1197,7 @@
   "windows": 536
  },
  "problems": [],
- "published_at": "2026-11-29T15:12:47+00:00",
+ "published_at": "2026-11-29T16:12:59+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-11-26T14:30:30+00:00",
