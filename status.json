@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-01T02:52:11+00:00",
+  "as_of": "2026-12-01T07:51:38+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -97,7 +97,7 @@
   "web_questions_this_month": 0
  },
  "bookie": {
-  "as_of": "2026-12-01T03:05:48+00:00",
+  "as_of": "2026-12-01T08:05:27+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -240,18 +240,18 @@
     "events": null,
     "p": null,
     "passes": false,
-    "reason": "439 held-out event(s) at about 74\u00a2 could only detect an edge above +11.4% a bet at 11 rule(s)  3 dataset(s) = 33 trial(s). Nothing was tested and nothing was spent.",
+    "reason": "440 held-out event(s) at about 74\u00a2 could only detect an edge above +11.6% a bet at 11 rule(s)  4 dataset(s) = 44 trial(s). Nothing was tested and nothing was spent.",
     "rule": "no:50-98@+2h~5^15:nbs2",
     "status": "refused"
    },
    {
-    "bets": 1000,
+    "bets": 1002,
     "dataset": "weather-high",
-    "edge": -0.067197,
-    "events": 695,
-    "p": 0.003448,
+    "edge": -0.064638,
+    "events": 696,
+    "p": 0.004864,
     "passes": false,
-    "reason": "loses -6.7% a bet after fees (p=0.003). The fee is doing what the fee does.",
+    "reason": "loses -6.5% a bet after fees (p=0.005). The fee is doing what the fee does.",
     "rule": "no:50-98@+8h~3^8:nbs2",
     "status": "tested"
    },
@@ -262,7 +262,7 @@
     "events": null,
     "p": null,
     "passes": false,
-    "reason": "508 held-out event(s) at about 74\u00a2 could only detect an edge above +10.6% a bet at 11 rule(s)  3 dataset(s) = 33 trial(s). Nothing was tested and nothing was spent.",
+    "reason": "510 held-out event(s) at about 74\u00a2 could only detect an edge above +10.8% a bet at 11 rule(s)  4 dataset(s) = 44 trial(s). Nothing was tested and nothing was spent.",
     "rule": "no:50-98@+8h~5^15:nbs2",
     "status": "refused"
    }
@@ -271,8 +271,8 @@
    {
     "alpha": 0.00833333,
     "dataset": "sports-games",
-    "edge": -0.26042,
-    "events": 329,
+    "edge": -0.26251,
+    "events": 330,
     "forecast": false,
     "p": 0.0,
     "rule": "no:85-95@+24h",
@@ -282,7 +282,7 @@
    {
     "alpha": 0.00833333,
     "dataset": "sports-games",
-    "edge": -0.29626,
+    "edge": -0.29599,
     "events": 345,
     "forecast": false,
     "p": 0.0,
@@ -291,26 +291,26 @@
     "trials": 6
    },
    {
-    "alpha": 0.00833333,
-    "dataset": "crypto-daily",
-    "edge": 0.04664,
-    "events": 225,
-    "forecast": false,
-    "p": 0.00156,
-    "rule": "no:85-95@+24h",
-    "survives": true,
-    "trials": 6
-   },
-   {
     "alpha": 0.00714286,
     "dataset": "weather-high",
-    "edge": -0.0672,
-    "events": 695,
+    "edge": -0.06464,
+    "events": 696,
     "forecast": true,
-    "p": 0.003448,
+    "p": 0.004864,
     "rule": "no:50-98@+8h~3^8:nbs2",
     "survives": false,
     "trials": 7
+   },
+   {
+    "alpha": 0.00833333,
+    "dataset": "crypto-daily",
+    "edge": 0.04201,
+    "events": 226,
+    "forecast": false,
+    "p": 0.006349,
+    "rule": "no:85-95@+24h",
+    "survives": true,
+    "trials": 6
    },
    {
     "alpha": 0.00714286,
@@ -326,10 +326,10 @@
    {
     "alpha": 0.00714286,
     "dataset": "weather-high",
-    "edge": -0.02706,
+    "edge": -0.02705,
     "events": 1018,
     "forecast": false,
-    "p": 0.057793,
+    "p": 0.057855,
     "rule": "no:75-85@+24h",
     "survives": false,
     "trials": 7
@@ -337,10 +337,10 @@
    {
     "alpha": 0.00714286,
     "dataset": "weather-high",
-    "edge": -0.0278,
-    "events": 719,
+    "edge": -0.02825,
+    "events": 720,
     "forecast": false,
-    "p": 0.100622,
+    "p": 0.09492,
     "rule": "no:75-85@+24h~5",
     "survives": false,
     "trials": 7
@@ -359,10 +359,10 @@
    {
     "alpha": 0.00238095,
     "dataset": "weather-high",
-    "edge": 0.00403,
-    "events": 1511,
+    "edge": 0.00416,
+    "events": 1512,
     "forecast": false,
-    "p": 0.581285,
+    "p": 0.56913,
     "rule": "no:85-95@+24h",
     "survives": false,
     "trials": 21
@@ -381,10 +381,10 @@
    {
     "alpha": 0.00714286,
     "dataset": "weather-high",
-    "edge": 0.00197,
-    "events": 1127,
+    "edge": 0.00211,
+    "events": 1128,
     "forecast": false,
-    "p": 0.81958,
+    "p": 0.806815,
     "rule": "no:85-95@+24h~5",
     "survives": false,
     "trials": 7
@@ -403,15 +403,15 @@
   "survivors": 1
  },
  "pit": {
-  "as_of": "2026-11-30T20:19:33+00:00",
-  "funding_capture_edge": -0.00299,
+  "as_of": "2026-12-01T07:31:09+00:00",
+  "funding_capture_edge": -0.00288,
   "held_out": [
    {
     "alpha": 1.5903e-05,
-    "edge": -0.01196,
+    "edge": -0.01371,
     "market": "KXAAPLPERP",
     "p": 0.0,
-    "rule": "fund:1:1",
+    "rule": "orb:3",
     "survives": false,
     "thin": true,
     "trades": 2,
@@ -420,7 +420,7 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.03523,
+    "edge": -0.03292,
     "market": "KXALUMINUMPERP",
     "p": 0.0,
     "rule": "fund:1:3",
@@ -468,10 +468,10 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.03402,
-    "market": "KXAVGOPERP",
+    "edge": -0.05798,
+    "market": "KXAMZNPERP",
     "p": 0.0,
-    "rule": "fund:1:1",
+    "rule": "orb:3",
     "survives": false,
     "thin": true,
     "trades": 2,
@@ -480,19 +480,19 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.01863,
-    "market": "KXBCHPERP",
+    "edge": -0.05798,
+    "market": "KXAMZNPERP",
     "p": 0.0,
-    "rule": "vwap:21",
+    "rule": "orb:9",
     "survives": false,
     "thin": true,
-    "trades": 17,
+    "trades": 2,
     "trials": 3144,
-    "wins": 1
+    "wins": 0
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.02215,
+    "edge": -0.02196,
     "market": "KXBRKBPERP",
     "p": 0.0,
     "rule": "vwap:3",
@@ -504,7 +504,7 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01105,
+    "edge": -0.01275,
     "market": "KXBTCPERP",
     "p": 0.0,
     "rule": "mom:3",
@@ -524,6 +524,18 @@
     "thin": true,
     "trades": 13,
     "trials": 6789,
+    "wins": 0
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.09375,
+    "market": "KXCSCOPERP",
+    "p": 0.0,
+    "rule": "vwap:3",
+    "survives": false,
+    "thin": true,
+    "trades": 2,
+    "trials": 3144,
     "wins": 0
    },
    {
@@ -552,43 +564,19 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.0995,
+    "edge": 0.05817,
     "market": "KXINTCPERP",
     "p": 0.0,
-    "rule": "mom:3",
+    "rule": "mrev:9",
     "survives": false,
     "thin": true,
     "trades": 2,
     "trials": 6789,
-    "wins": 0
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": -0.02793,
-    "market": "KXJNJPERP",
-    "p": 0.0,
-    "rule": "fund:1:1",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 3144,
-    "wins": 0
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": -0.02881,
-    "market": "KXKOPERP",
-    "p": 0.0,
-    "rule": "fund:1:1",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 3144,
-    "wins": 0
+    "wins": 2
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01487,
+    "edge": -0.01472,
     "market": "KXKSHIBPERP",
     "p": 0.0,
     "rule": "mom:3",
@@ -608,18 +596,6 @@
     "thin": true,
     "trades": 13,
     "trials": 6789,
-    "wins": 0
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": -0.01633,
-    "market": "KXLLYPERP",
-    "p": 0.0,
-    "rule": "vwap:3",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 3144,
     "wins": 0
    },
    {
@@ -648,7 +624,19 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.01796,
+    "edge": -0.03322,
+    "market": "KXPEPPERP",
+    "p": 0.0,
+    "rule": "orb:3",
+    "survives": false,
+    "thin": true,
+    "trades": 2,
+    "trials": 3144,
+    "wins": 0
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.02148,
     "market": "KXPGPERP",
     "p": 0.0,
     "rule": "orb:3",
@@ -660,8 +648,8 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.06419,
-    "market": "KXSBUXPERP",
+    "edge": -0.02469,
+    "market": "KXPGPERP",
     "p": 0.0,
     "rule": "vwap:3",
     "survives": false,
@@ -672,31 +660,31 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": 0.04516,
-    "market": "KXSNDKPERP",
+    "edge": -0.05059,
+    "market": "KXPLTRPERP",
     "p": 0.0,
-    "rule": "orb:3",
+    "rule": "fund:1:1",
     "survives": false,
     "thin": true,
     "trades": 2,
     "trials": 3144,
-    "wins": 2
+    "wins": 0
    },
    {
     "alpha": 1.5903e-05,
-    "edge": 0.04516,
+    "edge": -0.14527,
     "market": "KXSNDKPERP",
     "p": 0.0,
-    "rule": "orb:9",
+    "rule": "fund:1:1",
     "survives": false,
     "thin": true,
     "trades": 2,
     "trials": 3144,
-    "wins": 2
+    "wins": 0
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01584,
+    "edge": -0.01657,
     "market": "KXSOLPERP",
     "p": 0.0,
     "rule": "mom:3",
@@ -719,6 +707,18 @@
     "wins": 0
    },
    {
+    "alpha": 7.365e-06,
+    "edge": 0.07707,
+    "market": "KXTSLAPERP",
+    "p": 0.0,
+    "rule": "mrev:9",
+    "survives": false,
+    "thin": true,
+    "trades": 2,
+    "trials": 6789,
+    "wins": 2
+   },
+   {
     "alpha": 1.5903e-05,
     "edge": -0.05825,
     "market": "KXTXNPERP",
@@ -732,26 +732,14 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01762,
+    "edge": -0.01624,
     "market": "KXUNIPERP",
     "p": 0.0,
     "rule": "mom:3",
     "survives": false,
     "thin": true,
-    "trades": 6,
+    "trades": 7,
     "trials": 6789,
-    "wins": 0
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": -0.01792,
-    "market": "KXUS500PERP",
-    "p": 0.0,
-    "rule": "vwap:9",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 3144,
     "wins": 0
    },
    {
@@ -765,18 +753,6 @@
     "trades": 2,
     "trials": 6789,
     "wins": 0
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": 0.0248,
-    "market": "KXVVVPERP",
-    "p": 0.0,
-    "rule": "mrev:21",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 6789,
-    "wins": 2
    },
    {
     "alpha": 1.5903e-05,
@@ -827,18 +803,6 @@
     "wins": 1
    },
    {
-    "alpha": 1.5903e-05,
-    "edge": -0.0335,
-    "market": "KXKSHIBPERP",
-    "p": 1e-06,
-    "rule": "fund:1:9",
-    "survives": false,
-    "thin": true,
-    "trades": 10,
-    "trials": 3144,
-    "wins": 0
-   },
-   {
     "alpha": 7.365e-06,
     "edge": -0.02365,
     "market": "KXKSHIBPERP",
@@ -852,15 +816,15 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01084,
-    "market": "KXUNIPERP",
-    "p": 1e-06,
-    "rule": "mrev:21",
+    "edge": -0.016,
+    "market": "KXXRPPERP",
+    "p": 2e-06,
+    "rule": "mom:3",
     "survives": false,
     "thin": true,
-    "trades": 2,
+    "trades": 22,
     "trials": 6789,
-    "wins": 0
+    "wins": 2
    },
    {
     "alpha": 7.365e-06,
@@ -875,47 +839,11 @@
     "wins": 1
    },
    {
-    "alpha": 7.365e-06,
-    "edge": -0.04007,
-    "market": "KXAAVEPERP",
-    "p": 4e-06,
-    "rule": "mom:9",
-    "survives": false,
-    "thin": true,
-    "trades": 6,
-    "trials": 6789,
-    "wins": 0
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.02505,
-    "market": "KXWLDPERP",
-    "p": 7e-06,
-    "rule": "mom:9",
-    "survives": false,
-    "thin": true,
-    "trades": 5,
-    "trials": 6789,
-    "wins": 0
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.01518,
-    "market": "KXXRPPERP",
-    "p": 9e-06,
-    "rule": "mom:3",
-    "survives": false,
-    "thin": true,
-    "trades": 22,
-    "trials": 6789,
-    "wins": 2
-   },
-   {
     "alpha": 1.5903e-05,
-    "edge": -0.02118,
-    "market": "KXPGPERP",
-    "p": 1.1e-05,
-    "rule": "vwap:3",
+    "edge": -0.07323,
+    "market": "KXCSCOPERP",
+    "p": 3e-06,
+    "rule": "vwap:9",
     "survives": false,
     "thin": true,
     "trades": 2,
@@ -924,13 +852,25 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.04776,
-    "market": "KXNEARPERP",
-    "p": 1.6e-05,
-    "rule": "mom:21",
+    "edge": -0.01371,
+    "market": "KXETHPERP",
+    "p": 3e-06,
+    "rule": "mom:3",
     "survives": false,
     "thin": true,
-    "trades": 5,
+    "trades": 21,
+    "trials": 6789,
+    "wins": 5
+   },
+   {
+    "alpha": 7.365e-06,
+    "edge": -0.04007,
+    "market": "KXAAVEPERP",
+    "p": 4e-06,
+    "rule": "mom:9",
+    "survives": false,
+    "thin": true,
+    "trades": 6,
     "trials": 6789,
     "wins": 0
    },
@@ -948,15 +888,27 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01349,
-    "market": "KXDOGEPERP",
-    "p": 2.3e-05,
-    "rule": "mom:3",
+    "edge": -0.02749,
+    "market": "KXWLDPERP",
+    "p": 2.1e-05,
+    "rule": "mom:9",
     "survives": false,
     "thin": true,
-    "trades": 24,
+    "trades": 4,
     "trials": 6789,
-    "wins": 3
+    "wins": 0
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.01194,
+    "market": "KXCOSTPERP",
+    "p": 3.3e-05,
+    "rule": "vwap:3",
+    "survives": false,
+    "thin": true,
+    "trades": 2,
+    "trials": 3144,
+    "wins": 0
    },
    {
     "alpha": 1.5903e-05,
@@ -972,63 +924,27 @@
    },
    {
     "alpha": 7.365e-06,
-    "edge": -0.01231,
-    "market": "KXETHPERP",
-    "p": 4.9e-05,
-    "rule": "mom:3",
+    "edge": -0.02134,
+    "market": "KXSOLPERP",
+    "p": 4.8e-05,
+    "rule": "mom:21",
     "survives": false,
     "thin": true,
-    "trades": 21,
+    "trades": 6,
     "trials": 6789,
-    "wins": 6
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.02481,
-    "market": "KXDOGEPERP",
-    "p": 5.3e-05,
-    "rule": "mom:9",
-    "survives": false,
-    "thin": true,
-    "trades": 11,
-    "trials": 6789,
-    "wins": 1
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.01879,
-    "market": "KXBCHPERP",
-    "p": 5.7e-05,
-    "rule": "mom:9",
-    "survives": false,
-    "thin": true,
-    "trades": 20,
-    "trials": 6789,
-    "wins": 3
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.01384,
-    "market": "KXBCHPERP",
-    "p": 6.1e-05,
-    "rule": "mom:3",
-    "survives": false,
-    "thin": true,
-    "trades": 23,
-    "trials": 6789,
-    "wins": 3
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": -0.02329,
-    "market": "KXKSHIBPERP",
-    "p": 6.4e-05,
-    "rule": "fund:3:9",
-    "survives": false,
-    "thin": true,
-    "trades": 7,
-    "trials": 3144,
     "wins": 0
+   },
+   {
+    "alpha": 7.365e-06,
+    "edge": -0.01345,
+    "market": "KXBCHPERP",
+    "p": 5.4e-05,
+    "rule": "mom:3",
+    "survives": false,
+    "thin": true,
+    "trades": 24,
+    "trials": 6789,
+    "wins": 3
    },
    {
     "alpha": 7.365e-06,
@@ -1044,6 +960,18 @@
    },
    {
     "alpha": 7.365e-06,
+    "edge": -0.04215,
+    "market": "KXNEARPERP",
+    "p": 7.4e-05,
+    "rule": "mom:21",
+    "survives": false,
+    "thin": true,
+    "trades": 6,
+    "trials": 6789,
+    "wins": 0
+   },
+   {
+    "alpha": 7.365e-06,
     "edge": -0.01972,
     "market": "KXSOLPERP",
     "p": 8.9e-05,
@@ -1052,30 +980,6 @@
     "thin": true,
     "trades": 14,
     "trials": 6789,
-    "wins": 2
-   },
-   {
-    "alpha": 7.365e-06,
-    "edge": -0.01582,
-    "market": "KXBCHPERP",
-    "p": 9.3e-05,
-    "rule": "mom:21",
-    "survives": false,
-    "thin": true,
-    "trades": 13,
-    "trials": 6789,
-    "wins": 2
-   },
-   {
-    "alpha": 1.5903e-05,
-    "edge": 0.04313,
-    "market": "KXBABAPERP",
-    "p": 0.000101,
-    "rule": "fund:1:1",
-    "survives": false,
-    "thin": true,
-    "trades": 2,
-    "trials": 3144,
     "wins": 2
    },
    {
@@ -1092,10 +996,22 @@
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.05033,
-    "market": "KXDISPERP",
-    "p": 0.000108,
-    "rule": "fund:1:3",
+    "edge": -0.02541,
+    "market": "KXLINKPERP",
+    "p": 0.000123,
+    "rule": "orb:21",
+    "survives": false,
+    "thin": true,
+    "trades": 8,
+    "trials": 3144,
+    "wins": 0
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.02477,
+    "market": "KXPLDPERP",
+    "p": 0.000155,
+    "rule": "orb:3",
     "survives": false,
     "thin": true,
     "trades": 2,
@@ -1103,23 +1019,11 @@
     "wins": 0
    },
    {
-    "alpha": 7.365e-06,
-    "edge": -0.04835,
-    "market": "KXZECPERP",
-    "p": 0.000146,
-    "rule": "mom:9",
-    "survives": false,
-    "thin": true,
-    "trades": 12,
-    "trials": 6789,
-    "wins": 2
-   },
-   {
     "alpha": 1.5903e-05,
-    "edge": -0.03537,
-    "market": "KXSPCXPERP",
-    "p": 0.00016,
-    "rule": "orb:3",
+    "edge": -0.04886,
+    "market": "KXUNIPERP",
+    "p": 0.000162,
+    "rule": "fund:3:1",
     "survives": false,
     "thin": true,
     "trades": 3,
@@ -1127,26 +1031,38 @@
     "wins": 0
    },
    {
-    "alpha": 1.5903e-05,
-    "edge": -0.02218,
-    "market": "KXWLDPERP",
-    "p": 0.000179,
-    "rule": "fund:2:1",
+    "alpha": 7.365e-06,
+    "edge": -0.01741,
+    "market": "KXSUIPERP",
+    "p": 0.000166,
+    "rule": "mom:3",
     "survives": false,
     "thin": true,
-    "trades": 5,
-    "trials": 3144,
-    "wins": 0
+    "trades": 22,
+    "trials": 6789,
+    "wins": 3
    },
    {
     "alpha": 1.5903e-05,
-    "edge": -0.03461,
-    "market": "KXCATPERP",
-    "p": 0.000192,
-    "rule": "fund:1:1",
+    "edge": -0.01736,
+    "market": "KXBCHPERP",
+    "p": 0.000174,
+    "rule": "vwap:21",
     "survives": false,
     "thin": true,
-    "trades": 2,
+    "trades": 17,
+    "trials": 3144,
+    "wins": 1
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.04361,
+    "market": "KXUNIPERP",
+    "p": 0.000207,
+    "rule": "vwap:21",
+    "survives": false,
+    "thin": true,
+    "trades": 4,
     "trials": 3144,
     "wins": 0
    },
@@ -1163,30 +1079,114 @@
     "wins": 0
    },
    {
+    "alpha": 1.5903e-05,
+    "edge": -0.02539,
+    "market": "KXAAVEPERP",
+    "p": 0.00026,
+    "rule": "vwap:21",
+    "survives": false,
+    "thin": true,
+    "trades": 9,
+    "trials": 3144,
+    "wins": 0
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.01868,
+    "market": "KXLINKPERP",
+    "p": 0.000285,
+    "rule": "orb:9",
+    "survives": false,
+    "thin": true,
+    "trades": 14,
+    "trials": 3144,
+    "wins": 2
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.02397,
+    "market": "KXPEPPERP",
+    "p": 0.000291,
+    "rule": "vwap:3",
+    "survives": false,
+    "thin": true,
+    "trades": 2,
+    "trials": 3144,
+    "wins": 0
+   },
+   {
     "alpha": 7.365e-06,
-    "edge": -0.02005,
-    "market": "KXSOLPERP",
-    "p": 0.000243,
-    "rule": "mom:21",
+    "edge": -0.02684,
+    "market": "KXADAPERP",
+    "p": 0.000404,
+    "rule": "mom:9",
     "survives": false,
     "thin": true,
     "trades": 6,
     "trials": 6789,
     "wins": 0
+   },
+   {
+    "alpha": 7.365e-06,
+    "edge": -0.01729,
+    "market": "KXHYPEPERP",
+    "p": 0.000447,
+    "rule": "mom:3",
+    "survives": false,
+    "thin": true,
+    "trades": 27,
+    "trials": 6789,
+    "wins": 6
+   },
+   {
+    "alpha": 7.365e-06,
+    "edge": -0.01688,
+    "market": "KXBCHPERP",
+    "p": 0.000485,
+    "rule": "mom:9",
+    "survives": false,
+    "thin": true,
+    "trades": 21,
+    "trials": 6789,
+    "wins": 4
+   },
+   {
+    "alpha": 1.5903e-05,
+    "edge": -0.04133,
+    "market": "KXNEARPERP",
+    "p": 0.000517,
+    "rule": "fund:1:3",
+    "survives": false,
+    "thin": true,
+    "trades": 25,
+    "trials": 3144,
+    "wins": 5
+   },
+   {
+    "alpha": 7.365e-06,
+    "edge": -0.01537,
+    "market": "KXBNBPERP",
+    "p": 0.000548,
+    "rule": "mom:3",
+    "survives": false,
+    "thin": true,
+    "trades": 12,
+    "trials": 6789,
+    "wins": 1
    }
   ],
   "live_fills": 0,
   "live_orders": 0,
   "markets": 131,
-  "max_held_out_trades": 45,
+  "max_held_out_trades": 46,
   "nearest": null,
   "rules": 24,
   "survivors": 0,
   "trials": 3144,
-  "windows": 539
+  "windows": 542
  },
  "problems": [],
- "published_at": "2026-12-01T03:12:14+00:00",
+ "published_at": "2026-12-01T08:12:15+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-11-30T14:30:29+00:00",
