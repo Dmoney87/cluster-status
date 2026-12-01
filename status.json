@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-01T14:52:14+00:00",
+  "as_of": "2026-12-01T15:51:17+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 422
    },
    {
-    "forecasts": 781,
+    "forecasts": 792,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1796052689,
+    "newest": 1796139090,
     "tickers": 22
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 31
    },
    {
-    "forecasts": 190228,
+    "forecasts": 190270,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1796115067,
-    "tickers": 42104
+    "newest": 1796140226,
+    "tickers": 42146
    },
    {
-    "forecasts": 190228,
+    "forecasts": 190270,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1796115067,
-    "tickers": 42104
+    "newest": 1796140226,
+    "tickers": 42146
    }
   ],
   "scores": [
@@ -64,40 +64,40 @@
     "quoted": 1
    },
    {
-    "brier": 0.12038,
-    "brier_market": 0.12575,
-    "brier_quoted": 0.12038,
-    "contracts": 29,
-    "events": 15,
+    "brier": 0.11712,
+    "brier_market": 0.12226,
+    "brier_quoted": 0.11712,
+    "contracts": 30,
+    "events": 16,
     "lane": "llm",
     "method": "llm1",
-    "quoted": 29
+    "quoted": 30
    },
    {
     "brier": 0.11901,
-    "brier_market": 0.11463,
-    "brier_quoted": 0.15686,
-    "contracts": 42018,
-    "events": 7034,
+    "brier_market": 0.11453,
+    "brier_quoted": 0.15705,
+    "contracts": 42060,
+    "events": 7041,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2229
+    "quoted": 2259
    },
    {
     "brier": 0.1168,
-    "brier_market": 0.11463,
-    "brier_quoted": 0.15316,
-    "contracts": 42018,
-    "events": 7034,
+    "brier_market": 0.11453,
+    "brier_quoted": 0.15333,
+    "contracts": 42060,
+    "events": 7041,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2229
+    "quoted": 2259
    }
   ],
   "web_questions_this_month": 0
  },
  "bookie": {
-  "as_of": "2026-12-01T15:05:48+00:00",
+  "as_of": "2026-12-01T16:05:27+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1186,7 +1186,7 @@
   "windows": 542
  },
  "problems": [],
- "published_at": "2026-12-01T15:12:23+00:00",
+ "published_at": "2026-12-01T16:12:08+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-01T14:30:31+00:00",
