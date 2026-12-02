@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-02T16:51:31+00:00",
+  "as_of": "2026-12-02T17:51:51+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -28,18 +28,18 @@
     "tickers": 33
    },
    {
-    "forecasts": 190396,
+    "forecasts": 190438,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1796201447,
-    "tickers": 42146
+    "newest": 1796233886,
+    "tickers": 42188
    },
    {
-    "forecasts": 190396,
+    "forecasts": 190438,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1796201447,
-    "tickers": 42146
+    "newest": 1796233886,
+    "tickers": 42188
    }
   ],
   "scores": [
@@ -97,7 +97,7 @@
   "web_questions_this_month": 2
  },
  "bookie": {
-  "as_of": "2026-12-02T17:06:27+00:00",
+  "as_of": "2026-12-02T18:06:27+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1186,7 +1186,7 @@
   "windows": 545
  },
  "problems": [],
- "published_at": "2026-12-02T17:12:56+00:00",
+ "published_at": "2026-12-02T18:12:19+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-01T14:30:31+00:00",
