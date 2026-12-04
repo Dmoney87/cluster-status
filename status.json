@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-04T08:50:50+00:00",
+  "as_of": "2026-12-04T14:51:24+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -97,7 +97,7 @@
   "web_questions_this_month": 2
  },
  "bookie": {
-  "as_of": "2026-12-04T09:05:57+00:00",
+  "as_of": "2026-12-04T15:05:47+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -403,7 +403,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-04T07:27:26+00:00",
+  "as_of": "2026-12-04T12:19:37+00:00",
   "funding_capture_edge": -0.00435,
   "held_out": [
    {
@@ -1197,19 +1197,13 @@
   "windows": 551
  },
  "problems": [],
- "published_at": "2026-12-04T09:12:16+00:00",
+ "published_at": "2026-12-04T15:12:41+00:00",
  "version": 1,
  "warden": {
-  "as_of": "2026-12-01T14:30:31+00:00",
+  "as_of": "2026-12-04T14:30:31+00:00",
   "checked": 60,
   "lanes_ok": true,
-  "trade_date": "2026-12-01",
-  "vetoes": [
-   {
-    "lane": "earnings",
-    "reason": "reports earnings 2026-12-02, after the close",
-    "symbol": "CRM"
-   }
-  ]
+  "trade_date": "2026-12-04",
+  "vetoes": []
  }
 }
