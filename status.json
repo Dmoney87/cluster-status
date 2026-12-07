@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-07T14:51:11+00:00",
+  "as_of": "2026-12-07T15:51:12+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 433
    },
    {
-    "forecasts": 847,
+    "forecasts": 858,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1796571150,
+    "newest": 1796657669,
     "tickers": 22
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 34
    },
    {
-    "forecasts": 191236,
+    "forecasts": 191278,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1796633426,
-    "tickers": 42356
+    "newest": 1796658647,
+    "tickers": 42398
    },
    {
-    "forecasts": 191236,
+    "forecasts": 191278,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1796633426,
-    "tickers": 42356
+    "newest": 1796658647,
+    "tickers": 42398
    }
   ],
   "scores": [
@@ -74,30 +74,30 @@
     "quoted": 33
    },
    {
-    "brier": 0.119,
-    "brier_market": 0.11523,
-    "brier_quoted": 0.15714,
-    "contracts": 42270,
-    "events": 7076,
+    "brier": 0.11901,
+    "brier_market": 0.11514,
+    "brier_quoted": 0.15744,
+    "contracts": 42312,
+    "events": 7083,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2409
+    "quoted": 2437
    },
    {
-    "brier": 0.11677,
-    "brier_market": 0.11523,
-    "brier_quoted": 0.15322,
-    "contracts": 42270,
-    "events": 7076,
+    "brier": 0.11678,
+    "brier_market": 0.11514,
+    "brier_quoted": 0.15356,
+    "contracts": 42312,
+    "events": 7083,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2409
+    "quoted": 2437
    }
   ],
   "web_questions_this_month": 4
  },
  "bookie": {
-  "as_of": "2026-12-07T15:05:47+00:00",
+  "as_of": "2026-12-07T16:06:26+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1208,7 +1208,7 @@
   "windows": 560
  },
  "problems": [],
- "published_at": "2026-12-07T15:12:32+00:00",
+ "published_at": "2026-12-07T16:12:15+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-07T14:31:00+00:00",
