@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-09T08:51:50+00:00",
+  "as_of": "2026-12-09T14:50:48+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -97,7 +97,7 @@
   "web_questions_this_month": 6
  },
  "bookie": {
-  "as_of": "2026-12-09T09:05:26+00:00",
+  "as_of": "2026-12-09T15:05:26+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -414,7 +414,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-09T07:28:07+00:00",
+  "as_of": "2026-12-09T12:18:50+00:00",
   "funding_capture_edge": -0.00344,
   "held_out": [
    {
@@ -1208,18 +1208,23 @@
   "windows": 566
  },
  "problems": [],
- "published_at": "2026-12-09T09:13:26+00:00",
+ "published_at": "2026-12-09T15:12:31+00:00",
  "version": 1,
  "warden": {
-  "as_of": "2026-12-08T14:30:50+00:00",
+  "as_of": "2026-12-09T14:30:39+00:00",
   "checked": 60,
   "lanes_ok": true,
-  "trade_date": "2026-12-08",
+  "trade_date": "2026-12-09",
   "vetoes": [
    {
     "lane": "earnings",
     "reason": "reports earnings 2026-12-09, after the close",
     "symbol": "AVGO"
+   },
+   {
+    "lane": "earnings",
+    "reason": "reports earnings 2026-12-10, after the close",
+    "symbol": "COST"
    }
   ]
  }
