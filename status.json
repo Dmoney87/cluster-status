@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-14T15:51:27+00:00",
+  "as_of": "2026-12-14T16:50:46+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -21,10 +21,10 @@
     "tickers": 47
    },
    {
-    "forecasts": 83,
+    "forecasts": 84,
     "lane": "llm",
     "method": "llm1",
-    "newest": 1797091908,
+    "newest": 1797264247,
     "tickers": 36
    },
    {
@@ -94,10 +94,10 @@
     "quoted": 2630
    }
   ],
-  "web_questions_this_month": 8
+  "web_questions_this_month": 9
  },
  "bookie": {
-  "as_of": "2026-12-14T16:05:01+00:00",
+  "as_of": "2026-12-14T17:05:14+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1208,7 +1208,7 @@
   "windows": 581
  },
  "problems": [],
- "published_at": "2026-12-14T16:12:20+00:00",
+ "published_at": "2026-12-14T17:12:12+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-14T14:30:42+00:00",
