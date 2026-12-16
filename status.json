@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-16T08:51:30+00:00",
+  "as_of": "2026-12-16T14:51:27+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -97,7 +97,7 @@
   "web_questions_this_month": 10
  },
  "bookie": {
-  "as_of": "2026-12-16T09:05:23+00:00",
+  "as_of": "2026-12-16T15:05:23+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -414,7 +414,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-16T07:31:01+00:00",
+  "as_of": "2026-12-16T12:19:05+00:00",
   "funding_capture_edge": -0.00203,
   "held_out": [
    {
@@ -1208,13 +1208,13 @@
   "windows": 587
  },
  "problems": [],
- "published_at": "2026-12-16T09:12:40+00:00",
+ "published_at": "2026-12-16T15:12:33+00:00",
  "version": 1,
  "warden": {
-  "as_of": "2026-12-15T14:30:28+00:00",
+  "as_of": "2026-12-16T14:31:06+00:00",
   "checked": 60,
   "lanes_ok": true,
-  "trade_date": "2026-12-15",
+  "trade_date": "2026-12-16",
   "vetoes": []
  }
 }
