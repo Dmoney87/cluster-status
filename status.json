@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-16T14:51:27+00:00",
+  "as_of": "2026-12-16T15:51:27+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 435
    },
    {
-    "forecasts": 1030,
+    "forecasts": 1055,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1797348846,
+    "newest": 1797435107,
     "tickers": 47
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 36
    },
    {
-    "forecasts": 192748,
+    "forecasts": 192790,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1797411062,
-    "tickers": 42734
+    "newest": 1797436262,
+    "tickers": 42776
    },
    {
-    "forecasts": 192748,
+    "forecasts": 192790,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1797411062,
-    "tickers": 42734
+    "newest": 1797436262,
+    "tickers": 42776
    }
   ],
   "scores": [
@@ -75,29 +75,29 @@
    },
    {
     "brier": 0.11902,
-    "brier_market": 0.1172,
-    "brier_quoted": 0.15918,
-    "contracts": 42648,
-    "events": 7139,
+    "brier_market": 0.11733,
+    "brier_quoted": 0.15946,
+    "contracts": 42690,
+    "events": 7146,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2659
+    "quoted": 2684
    },
    {
-    "brier": 0.11685,
-    "brier_market": 0.1172,
-    "brier_quoted": 0.15632,
-    "contracts": 42648,
-    "events": 7139,
+    "brier": 0.11684,
+    "brier_market": 0.11733,
+    "brier_quoted": 0.15641,
+    "contracts": 42690,
+    "events": 7146,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2659
+    "quoted": 2684
    }
   ],
   "web_questions_this_month": 10
  },
  "bookie": {
-  "as_of": "2026-12-16T15:05:23+00:00",
+  "as_of": "2026-12-16T16:05:55+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -1208,7 +1208,7 @@
   "windows": 587
  },
  "problems": [],
- "published_at": "2026-12-16T15:12:33+00:00",
+ "published_at": "2026-12-16T16:12:55+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-16T14:31:06+00:00",
