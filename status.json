@@ -1,23 +1,23 @@
 {
  "augur": {
-  "as_of": "2026-12-19T08:50:29+00:00",
+  "as_of": "2026-12-19T15:51:07+00:00",
   "exported_lanes": [
    "weather",
    "econ"
   ],
   "lanes": [
    {
-    "forecasts": 11086,
+    "forecasts": 11099,
     "lane": "econ",
     "method": "cpi1",
-    "newest": 1797089638,
+    "newest": 1797694386,
     "tickers": 435
    },
    {
-    "forecasts": 1105,
+    "forecasts": 1130,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1797607919,
+    "newest": 1797694386,
     "tickers": 47
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 37
    },
    {
-    "forecasts": 193252,
+    "forecasts": 193294,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1797670201,
-    "tickers": 42860
+    "newest": 1797695423,
+    "tickers": 42902
    },
    {
-    "forecasts": 193252,
+    "forecasts": 193294,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1797670201,
-    "tickers": 42860
+    "newest": 1797695423,
+    "tickers": 42902
    }
   ],
   "scores": [
@@ -64,40 +64,40 @@
     "quoted": 3
    },
    {
-    "brier": 0.12886,
-    "brier_market": 0.12885,
-    "brier_quoted": 0.12886,
-    "contracts": 35,
-    "events": 18,
+    "brier": 0.12325,
+    "brier_market": 0.12295,
+    "brier_quoted": 0.12325,
+    "contracts": 37,
+    "events": 19,
     "lane": "llm",
     "method": "llm1",
-    "quoted": 35
+    "quoted": 37
    },
    {
-    "brier": 0.11904,
-    "brier_market": 0.11808,
-    "brier_quoted": 0.16056,
-    "contracts": 42774,
-    "events": 7160,
+    "brier": 0.11906,
+    "brier_market": 0.11849,
+    "brier_quoted": 0.16095,
+    "contracts": 42816,
+    "events": 7167,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2732
+    "quoted": 2759
    },
    {
-    "brier": 0.11684,
-    "brier_market": 0.11808,
-    "brier_quoted": 0.15733,
-    "contracts": 42774,
-    "events": 7160,
+    "brier": 0.11686,
+    "brier_market": 0.11849,
+    "brier_quoted": 0.15774,
+    "contracts": 42816,
+    "events": 7167,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2732
+    "quoted": 2759
    }
   ],
   "web_questions_this_month": 11
  },
  "bookie": {
-  "as_of": "2026-12-19T09:06:03+00:00",
+  "as_of": "2026-12-19T16:05:54+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -414,7 +414,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-19T07:29:58+00:00",
+  "as_of": "2026-12-19T12:19:14+00:00",
   "funding_capture_edge": -0.0081,
   "held_out": [
    {
@@ -1208,7 +1208,7 @@
   "windows": 596
  },
  "problems": [],
- "published_at": "2026-12-19T09:12:30+00:00",
+ "published_at": "2026-12-19T16:12:39+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-17T14:31:12+00:00",
