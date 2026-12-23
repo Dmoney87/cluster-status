@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-23T09:51:33+00:00",
+  "as_of": "2026-12-23T15:51:51+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 435
    },
    {
-    "forecasts": 1205,
+    "forecasts": 1230,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1797953458,
+    "newest": 1798039898,
     "tickers": 47
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 39
    },
    {
-    "forecasts": 193882,
+    "forecasts": 193924,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1798019462,
-    "tickers": 43028
+    "newest": 1798041062,
+    "tickers": 43070
    },
    {
-    "forecasts": 193882,
+    "forecasts": 193924,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1798019462,
-    "tickers": 43028
+    "newest": 1798041062,
+    "tickers": 43070
    }
   ],
   "scores": [
@@ -75,29 +75,29 @@
    },
    {
     "brier": 0.11906,
-    "brier_market": 0.11935,
-    "brier_quoted": 0.16136,
-    "contracts": 42942,
-    "events": 7188,
+    "brier_market": 0.1198,
+    "brier_quoted": 0.16138,
+    "contracts": 42984,
+    "events": 7195,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2845
+    "quoted": 2874
    },
    {
     "brier": 0.11687,
-    "brier_market": 0.11935,
-    "brier_quoted": 0.15821,
-    "contracts": 42942,
-    "events": 7188,
+    "brier_market": 0.1198,
+    "brier_quoted": 0.15835,
+    "contracts": 42984,
+    "events": 7195,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2845
+    "quoted": 2874
    }
   ],
   "web_questions_this_month": 15
  },
  "bookie": {
-  "as_of": "2026-12-23T10:05:02+00:00",
+  "as_of": "2026-12-23T16:05:26+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -414,7 +414,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-23T07:30:34+00:00",
+  "as_of": "2026-12-23T12:19:56+00:00",
   "funding_capture_edge": -0.00848,
   "held_out": [
    {
@@ -1208,7 +1208,7 @@
   "windows": 608
  },
  "problems": [],
- "published_at": "2026-12-23T10:12:20+00:00",
+ "published_at": "2026-12-23T16:12:15+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-17T14:31:12+00:00",
