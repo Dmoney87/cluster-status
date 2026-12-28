@@ -1,6 +1,6 @@
 {
  "augur": {
-  "as_of": "2026-12-28T09:51:52+00:00",
+  "as_of": "2026-12-28T15:52:23+00:00",
   "exported_lanes": [
    "weather",
    "econ"
@@ -14,10 +14,10 @@
     "tickers": 435
    },
    {
-    "forecasts": 1330,
+    "forecasts": 1355,
     "lane": "econ",
     "method": "zq1",
-    "newest": 1798385493,
+    "newest": 1798471863,
     "tickers": 47
    },
    {
@@ -28,18 +28,18 @@
     "tickers": 40
    },
    {
-    "forecasts": 194722,
+    "forecasts": 194764,
     "lane": "weather",
     "method": "nbs1",
-    "newest": 1798451459,
-    "tickers": 43238
+    "newest": 1798473038,
+    "tickers": 43280
    },
    {
-    "forecasts": 194722,
+    "forecasts": 194764,
     "lane": "weather",
     "method": "nbs2",
-    "newest": 1798451459,
-    "tickers": 43238
+    "newest": 1798473038,
+    "tickers": 43280
    }
   ],
   "scores": [
@@ -75,29 +75,29 @@
    },
    {
     "brier": 0.11908,
-    "brier_market": 0.11972,
-    "brier_quoted": 0.16217,
-    "contracts": 43152,
-    "events": 7223,
+    "brier_market": 0.1197,
+    "brier_quoted": 0.16222,
+    "contracts": 43194,
+    "events": 7230,
     "lane": "weather",
     "method": "nbs1",
-    "quoted": 2972
+    "quoted": 3001
    },
    {
-    "brier": 0.1169,
-    "brier_market": 0.11972,
-    "brier_quoted": 0.15926,
-    "contracts": 43152,
-    "events": 7223,
+    "brier": 0.11691,
+    "brier_market": 0.1197,
+    "brier_quoted": 0.15947,
+    "contracts": 43194,
+    "events": 7230,
     "lane": "weather",
     "method": "nbs2",
-    "quoted": 2972
+    "quoted": 3001
    }
   ],
   "web_questions_this_month": 18
  },
  "bookie": {
-  "as_of": "2026-12-28T10:05:59+00:00",
+  "as_of": "2026-12-28T16:05:59+00:00",
   "datasets": 3,
   "forecast_rules": 2,
   "forecast_study": [
@@ -414,7 +414,7 @@
   "survivors": 0
  },
  "pit": {
-  "as_of": "2026-12-28T07:30:22+00:00",
+  "as_of": "2026-12-28T12:19:40+00:00",
   "funding_capture_edge": -0.00863,
   "held_out": [
    {
@@ -1208,7 +1208,7 @@
   "windows": 623
  },
  "problems": [],
- "published_at": "2026-12-28T10:12:11+00:00",
+ "published_at": "2026-12-28T16:12:55+00:00",
  "version": 1,
  "warden": {
   "as_of": "2026-12-17T14:31:12+00:00",
